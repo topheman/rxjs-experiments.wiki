@@ -2,11 +2,11 @@ The first goal of this project was to practice on RxJS. When I wanted to experim
 
 You will find in that wiki all the things that aren't about RxJS on this project.
 
-##AppCache
+## AppCache
 
 [AppCache](https://developer.mozilla.org/en-US/docs/Web/HTML/Using_the_application_cache) has been removed from Web Standards. It may be deprecated, it's the only [cross-browser](http://caniuse.com/#search=AppCache) *"API"* that let's you provide offline browsing to your websites ...
 
-###Runtime
+### Runtime
 
 You need a `manifest.appcache` file where you reference:
 
@@ -42,7 +42,7 @@ That way, `iframe-inject-appcache-manifest.html` is the Master entry, and `index
 
 Try the app in offline mode, you'll find out the page changes.
 
-###Build / Dev workflow
+### Build / Dev workflow
 
 Some things to know about AppCache:
 
@@ -58,6 +58,6 @@ In production, the `manifest.appcache` generated contains the names of the files
 
 So, no need to worry about the manifest, it's automatically managed. If you need to generate a build with a manifest that wont cache anything, just use `APPCACHE=false` ...
 
-##Service Workers
+## Service Workers
 
 Section to come - Work still in progress ...
